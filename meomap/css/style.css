@@ -129,17 +129,19 @@ gap: 1.25rem
 .hero {
   /* HOAN_THIEN */
   display: flex;
-align-items: center
+align-items: center;
 
 }
 
 .hero-text {
   /* HOAN_THIEN */
-  flex: 1
+  flex: 1;
 }
 
 .hero-img {
   /* HOAN_THIEN */
+  width:auto;
+height: auto;
 }
 
 /* ===== Có sẵn: bảng, form, chân trang, trang trí (không chấm điểm, không cần sửa) ===== */
@@ -314,3 +316,90 @@ tfoot td {
 
 /* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
 /* PHA_2 */
+
+/* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
+
+/* 1. Ảnh co giãn theo khung chứa */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* 2. Header: cho phép các thành phần xuống hàng */
+.header-inner {
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.main-nav ul {
+  flex-wrap: wrap;
+}
+
+/* 3. Khối thẻ: giao diện điện thoại */
+
+/* Mỗi hàng có một thẻ */
+.card {
+  flex-basis: 100%;
+  flex-direction: column;
+}
+
+/* Ảnh nằm phía trên và rộng hết thẻ */
+.card-img {
+  flex: 0 0 100%;
+  width: 100%;
+}
+
+/* 4. Khối Hero: giao diện điện thoại */
+
+/* Chữ và ảnh xếp dọc */
+.hero {
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* Ảnh rộng hết khung chứa */
+.hero-img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+
+/* ===== Tablet: từ 768px ===== */
+
+@media (min-width: 768px) {
+
+  /* Card: ảnh và nội dung nằm ngang */
+  .card {
+    flex-direction: row;
+  }
+
+  /* Ảnh chiếm 40% chiều rộng thẻ */
+  .card-img {
+    flex: 0 0 40%;
+  }
+
+  /* Hero: chữ và ảnh nằm cùng hàng */
+  .hero {
+    flex-direction: row;
+  }
+
+  /* Ảnh Hero chiếm 45% */
+  .hero-img {
+    width: 45%;
+    max-width: 45%;
+  }
+
+}
+
+
+/* ===== Desktop: từ 1024px ===== */
+
+@media (min-width: 1024px) {
+
+  /* Hai thẻ trên một hàng */
+  .card {
+    flex-basis: 48%;
+  }
+
+}
