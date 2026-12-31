@@ -121,6 +121,9 @@ margin: 0;
 
 .card-list {
   /* HOAN_THIEN */
+  display: flex;
+flex-wrap: wrap;
+gap: 1.25rem
 }
 
 .hero {
