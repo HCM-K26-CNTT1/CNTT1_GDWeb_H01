@@ -128,10 +128,14 @@ gap: 1.25rem
 
 .hero {
   /* HOAN_THIEN */
+  display: flex;
+align-items: center
+
 }
 
 .hero-text {
   /* HOAN_THIEN */
+  flex: 1
 }
 
 .hero-img {
